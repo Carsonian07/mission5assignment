@@ -1,0 +1,41 @@
+﻿@{
+    ViewData["Title"] = "Tutor Calculator";
+    var rate = 30; // change this to whatever you want to charge per hour
+}
+
+<h1>Jiu Jitsu Tutor Calculator</h1>
+<p>Enter how many hours you want, then calculate the total.</p>
+
+<div class="row mt-4">
+    <div class="col-md-6">
+
+        <div class="mb-3">
+            <label for="hours" class="form-label">Hours needed</label>
+            <input type="number" class="form-control" id="hours" min="0" step="0.5" placeholder="e.g., 2" />
+            <div id="hoursError" class="text-danger mt-1" style="display:none;">
+                Please enter a positive number of hours.
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label for="rate" class="form-label">Rate per hour</label>
+            <input type="text" class="form-control" id="rate" value="$@rate" readonly />
+        </div>
+
+        <button id="calcBtn" class="btn btn-success">Calculate Total</button>
+
+        <div class="mt-4">
+            <label for="total" class="form-label">Total</label>
+            <input type="text" class="form-control" id="total" readonly />
+        </div>
+
+        <a class="btn btn-link mt-3" asp-controller="Home" asp-action="Index">← Back to Home</a>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        window.jjRate = @rate;
+    </script>
+    <script src="~/js/tutor.js"></script>
+}

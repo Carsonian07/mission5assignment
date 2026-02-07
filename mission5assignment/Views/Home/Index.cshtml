@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to My Jiu Jitsu Hub</h1>
+    <p class="lead">Fundamentals of Brazilian Jiu Jitsu</p>
+</div>
+
+<hr />
+
+<div class="row mt-4">
+    <div class="col-md-6">
+        <img src="~/img/jiujitsu1.jpg"
+             class="img-fluid rounded shadow w-100"
+             style="object-fit: cover; height: 750px;"
+             alt="Jiu Jitsu training" />
+    </div>
+
+    <div class="col-md-6">
+        <img src="~/img/jiujitsu2.jpg"
+             class="img-fluid rounded shadow w-100"
+             style="object-fit: cover; height: 750px;"
+             alt="Jiu Jitsu training" />
+    </div>
+</div>
+
+
+<div class="mt-4">
+
+    <h2>About Brazilian Jiu Jitsu</h2>
+
+    <p>
+        Brazilian Jiu Jitsu is a grappling martial art that focuses on technique,
+        leverage, and control.
+        It teaches you how to stay calm under pressure.
+    </p>
+
+    <p>
+        Every training session feels like solving a puzzle.
+        You learn how to escape bad positions, improve small details,
+        and grow mentally and physically to submit the opponent. 
+    </p>
+
+    <p>
+        BJJ also builds discipline, confidence, and strong friendships
+        through consistent training and teamwork.
+    </p>
+
+    <a class="btn btn-primary mt-3"
+       asp-controller="Home"
+       asp-action="Tutor">
+        Try the Tutor Calculator
+    </a>
+
+</div>
